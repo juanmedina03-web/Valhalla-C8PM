@@ -1,3 +1,9 @@
+Título del proyecto **Prueba Técnica Frontend · Coder Junior Valhalla**
+nombre completo,JUAN PABLO MEDINA QUIÑONES
+clan VAN ROSSUM
+cohorte.C8 PLUS 
+
+
 HTTP
 https://github.com/juanmedina03-web/Valhalla-C8PM.git
 
