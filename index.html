@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valhalla</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <header id="home" class="hero-bg">
+        <div class="header-top">
+            <div class="logo">
+                <img src="./assets/img/Valhalla.jpg" alt="Logo de Valhalla">
+                <p>Valhalla</p>
+            </div>
+
+            <nav class="nav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#about">Nosotros</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+                    <li><a href="#testimonios">Testimonios</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="hero-content">
+            <h1>
+                <span class="highlight">Soluciones inteligentes para hacer crecer</span> tu negocio en línea
+            </h1>
+            <p>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y teayudamos a lanzar software confiable.</p>
+            <form class="hero-form" method="POST" action="/suscripcion">
+            <label for="email-hero" class="sr-only">Tu correo electrónico</label>
+            <input id="email-hero" class="form-input" type="email" name="email" placeholder="Tu correo electrónico" required>
+            <button class="btn" type="submit">Suscribirme</button>
+            </form>
+        </div>
+
+<div class="hero-banner">
+    <img src="./assets/img/fondo-hero.jpg" alt="Banner de Valhalla">
+</div>
+
+    </header>
+
+    <main>
+        <section id="about">
+            <h2 class="highlight">El mejor lugar para auditar tu software </h2>
+            <p>
+                Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
+                vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos
+                concretos para corregir. <a href="#servicios">Conoce más</a>
+            </p>
+        </section>
+
+        <section id="servicios">
+            <div class="servicios-intro">
+                <img src="./assets/img/images.jpg" alt="Oficina" class="about-img">
+                <div>
+                    <h2 class="highlight">Acompañamos a equipos en toda Latinoamérica</h2>
+                    <p>
+                        Startups, agencias y áreas de TI confían en nosotros para mantener su software sano
+                        mientras crecen.
+                    </p>
+                </div>
+            </div>
+
+            <div class="servicios-container">
+                <ul class="acordeon">
+                    <li>
+                        <details>
+                            <summary>
+                                <h3 class="highlight">Publicación</h3>
+                            </summary>
+                            <p>Planea, revisa y publica cada versión con controles de calidad automáticos.</p>
+                        </details>
+                    </li>
+                    <li>
+                        <details>
+                            <summary>
+                                <h3 class="highlight">Analítica</h3>
+                            </summary>
+                            <p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
+                        </details>
+                    </li>
+                    <li>
+                        <details>
+                            <summary>
+                                <h3 class="highlight">Acompañamiento</h3>
+                            </summary>
+                            <p>Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
+                        </details>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="preguntas-frecuentes">
+            <div class="preguntas_container">
+                <h2 class="highlight">Preguntas frecuentes</h2>
+                <ul class="acordeon">
+                    <li>
+                        <details>
+                            <summary>
+                                <h3>¿Cómo me registro en el servicio?</h3>
+                            </summary>
+                            <p>Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
+                        </details>
+                    </li>
+                    <li>
+                        <details>
+                            <summary>
+                                <h3>¿Qué debo preparar antes de empezar?</h3>
+                            </summary>
+                            <p>Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
+                        </details>
+                    </li>
+                    <li>
+                        <details>
+                            <summary>
+                                <h3>¿Mi empresa necesita un equipo técnico propio?</h3>
+                            </summary>
+                            <p>
+                                No. Nuestro reporte está pensado para que cualquier persona del negocio
+                                entienda las prioridades.
+                            </p>
+                        </details>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="ayuda-container" aria-labelledby="ayuda-titulo">
+            <h2 id="ayuda-titulo" class="highlight">¿Cómo podemos ayudarte?</h2>
+            <p id="ayuda">Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
+            <form class="ayuda-form" method="POST" action="/suscripcion">
+                <label for="email-boletin" class="sr-only">Tu correo electrónico</label>
+                <input id="email-boletin" class="form-input" type="email" name="email" placeholder="Tu correo electrónico" required>
+                <button class="btn" type="submit">Suscribirme</button>
+            </form>
+        </section>
+
+        <section id="testimonios" class="testimonials">
+            <div class="testimonials-container">
+                <span class="section-label">Testimonios</span>
+                <h2>Lo que dicen nuestros clientes</h2>
+
+                <div class="testimonials-list">
+                    <article id="testimonial-1" class="testimonial-card">
+                        <p class="testimonial-text">
+                            "Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo."
+                        </p>
+                        <h3>Amelia Ortiz</h3>
+                        <span>Gerente general</span>
+                    </article>
+
+                    <article id="testimonial-2" class="testimonial-card">
+                        <p class="testimonial-text">
+                            "Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre."
+                        </p>
+                        <h3>Jacobo Restrepo</h3>
+                        <span>CTO</span>
+                    </article>
+
+                    <article id="testimonial-3" class="testimonial-card">
+                        <p class="testimonial-text">
+                            "Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno."
+                        </p>
+                        <h3>Mariana Quintero</h3>
+                        <span>Líder de producto</span>
+                    </article>
+                </div>
+
+                <nav class="testimonial-indicators" aria-label="Navegación de testimonios">
+                    <a href="#testimonial-1" aria-label="Testimonio 1"></a>
+                    <a href="#testimonial-2" aria-label="Testimonio 2"></a>
+                    <a href="#testimonial-3" aria-label="Testimonio 3"></a>
+                </nav>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="./assets/img/Valhalla.jpg" alt="Logo de Valhalla">
+                <p>Valhalla</p>
+            </div>
+            <nav class="footer-nav" aria-label="Navegación del pie de página">
+                <ul>
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#about">Nosotros</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+                    <li><a href="#testimonios">Testimonios</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+</body>
+</html>
