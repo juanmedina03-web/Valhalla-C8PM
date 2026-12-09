@@ -1,7 +1,8 @@
 HTTP
-
+https://github.com/juanmedina03-web/Valhalla-C8PM.git
 
 LANDING PAGE
+https://juanmedina03-web.github.io/Valhalla-C8PM/
 
 
 -Use la IA para que me organizara ambos textos tanto el .HTML Y el .CSS.-
